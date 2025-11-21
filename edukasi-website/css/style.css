@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: url('../images/batik-background.jpeg') repeat;
+    color: #333;
+    min-height: 100vh;
+}
+header {
+    background: #092f4ecc;
+    color: #fff;
+    padding: 25px 0 15px 0;
+    text-align: center;
+    animation: slideDown 1.5s;
+    position: relative; /* tambahkan supaya posisi absolute bisa bekerja */
+}
+
+.floating-icon {
+    position: absolute;
+    top: 16px;
+    width: 40px;
+    animation: iconMove 2s infinite alternate,
+               iconSwing 2.6s infinite alternate,
+               iconScale 3.6s infinite alternate;
+}
+
+.floating-icon.left-logo {
+    left: 25px;
+}
+.floating-icon.right-logo {
+    right: 25px;
+}
+
+/* Animasi seperti naik-turun, goyang, dan membesar */
+@keyframes iconMove {
+    from { transform: translateY(0);}
+    to   { transform: translateY(30px);}
+}
+@keyframes iconSwing {
+    0%   { rotate: -2deg; }
+    50%  { rotate:  2deg; }
+    100% { rotate: -2deg; }
+}
+@keyframes iconScale {
+    from { scale: 1; }
+    to   { scale: 1.08; }
+}
+header {
+    background: #092f4ecc;
+    color: #fff;
+    padding: 25px 0 15px 0;
+    text-align: center;
+    animation: slideDown 1.5s;
+    
+}
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-100px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+nav {
+    background: #fff9c4cc;
+    padding: 0.5em;
+    text-align: center;
+}
+nav a {
+    color: #1a237e;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.5s;
+}
+nav a:hover {
+    color: #673ab7;
+    text-shadow: 0 0 4px #ddd;
+}
+.section {
+    background: #fffbeef0;
+    margin: 24px auto;
+    max-width: 860px;
+    padding: 18px 24px 24px 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 7px #1112;
+    animation: fadeIn .7s;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.floating-icon {
+    position: absolute;
+    right: 25px;
+    top: 16px;
+    width: 40px;
+    animation: iconMove 2s infinite alternate;
+}
+@keyframes iconMove {
+    from { transform: translateY(0);}
+    to { transform: translateY(30px);}
+}
+footer {
+    background: #145286cc;
+    color: white;
+    text-align: center;
+    padding: 14px 0;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.question { margin-bottom: 18px; }
+label { display: block; margin-top: 4px; }
+button {
+    background: #8bc34acc;
+    color: #fff;
+    padding: 7px 17px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin: 16px 0;
+    cursor: pointer;
+    transition: background .3s;
+}
+button:hover { background: #388e3c; }
